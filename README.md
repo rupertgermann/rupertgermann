@@ -11,6 +11,10 @@ occasional browser game. Most of these projects are developed in close
 collaboration with coding agents: short feedback loops, real-world use, and
 continuous iteration.
 
+If you’d like to support my open-source work, you can find me on
+[Patreon](https://www.patreon.com/cw/RupertGermann) or
+[Buy Me a Coffee](https://buymeacoffee.com/rupertgermann).
+
 ## What I’m working on
 
 | Project | What it does |
