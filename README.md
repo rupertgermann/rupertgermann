@@ -47,3 +47,5 @@ forward to TYPO3 v14 while preserving a migration path for long-lived sites.
 - Desktop tooling with Electron, Tauri, and Rust
 - Sustainable evolution of legacy systems
 - Human-centered analytics, coaching, and decision-support software
+
+[![@rupertgermann's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=rupertgermann&theme=0)](https://git-wrapped.com/2026/rupertgermann)
